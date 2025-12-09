@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Usaha Saya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://via.placeholder.com/1400x400') center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px #000;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nama Usaha Anda</h1>
+    <p>Tagline usaha Anda disini</p>
+  </header>
+
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#produk">Produk</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <div class="hero" id="beranda">
+    Selamat Datang di Usaha Kami
+  </div>
+
+  <div class="container">
+    <div class="card" id="produk">
+      <h2>Produk Kami</h2>
+      <p>Masukkan daftar produk atau layanan Anda di sini.</p>
+      <ul>
+        <li>Produk 1</li>
+        <li>Produk 2</li>
+        <li>Produk 3</li>
+      </ul>
+    </div>
+
+    <div class="card" id="tentang">
+      <h2>Tentang Kami</h2>
+      <p>Tuliskan deskripsi singkat tentang usaha Anda, visi, misi, atau cerita usaha.</p>
+    </div>
+
+    <div class="card" id="kontak">
+      <h2>Kontak</h2>
+      <p>Nomor WA: 08xxxxxxxxxx</p>
+      <p>Alamat: Tulis alamat usaha Anda</p>
+      <p>Email: email@contoh.com</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Usaha Anda. Semua Hak Dilindungi.
+  </footer>
+</body>
+</html>
